@@ -1,0 +1,28 @@
+.shield-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: monospace;
+  cursor: pointer;
+  vertical-align: middle;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+  z-index: 9999;
+}
+.shield-badge:hover { opacity: 0.85; }
+
+#shield-tooltip {
+  position: fixed;
+  z-index: 999999;
+  pointer-events: none;
+  animation: shield-fade-in 0.12s ease;
+}
+
+@keyframes shield-fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

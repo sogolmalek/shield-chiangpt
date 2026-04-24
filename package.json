@@ -1,0 +1,14 @@
+{
+  "name": "shield-chaingpt",
+  "version": "2.0.0",
+  "description": "Solana rug detection — RugCheck + Solana RPC + ChainGPT Web3 LLM",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && node server.js",
+    "install:backend": "cd backend && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sogolmalek/shield-chaingpt"
+  }
+}

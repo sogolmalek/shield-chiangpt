@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: shield-chaingpt
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: CHAINGPT_API_KEY
+        sync: false
+      - key: SOLANA_RPC
+        sync: false
